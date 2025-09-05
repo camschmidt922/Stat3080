@@ -83,7 +83,7 @@ Used the normal distribution function, pnorm calculates the CDF at the given val
 
 ### b
 ```{r}
-p2b <- qnorm(0.05, mean=64, sd=12)
+p2b <- qnorm(0.05, mean=63, sd=12)
 ```
 Used the normal distribution function, qnorm calculates the quantile of the CDF given a probability.
 
